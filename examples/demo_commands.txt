@@ -1,0 +1,5 @@
+# Example commands for the Financial News Risk Agent
+
+python cli.py analyze --ticker TSLA --limit 5
+python cli.py analyze --query "NVIDIA" --limit 7 --save-report --out outputs
+python cli.py analyze --query "renewable energy" --limit 6
